@@ -1,0 +1,50 @@
+{
+    "1": {
+        "density": "MEDIUM",
+        "occupancy": 53.32
+    },
+    "2": {
+        "density": "LOW",
+        "occupancy": 17.69
+    },
+    "3": {
+        "density": "MEDIUM",
+        "occupancy": 66.27
+    },
+    "4": {
+        "density": "MEDIUM",
+        "occupancy": 54.71
+    },
+    "5": {
+        "density": "MEDIUM",
+        "occupancy": 53.88
+    },
+    "6": {
+        "density": "MEDIUM",
+        "occupancy": 68.34
+    },
+    "7": {
+        "density": "MEDIUM",
+        "occupancy": 50.43
+    },
+    "8": {
+        "density": "MEDIUM",
+        "occupancy": 32.79
+    },
+    "9": {
+        "density": "MEDIUM",
+        "occupancy": 55.25
+    },
+    "10": {
+        "density": "MEDIUM",
+        "occupancy": 50.66
+    },
+    "11": {
+        "density": "MEDIUM",
+        "occupancy": 65.37
+    },
+    "12": {
+        "density": "MEDIUM",
+        "occupancy": 42.32
+    }
+}
